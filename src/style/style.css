@@ -76,7 +76,7 @@ li a:hover {
   border-radius: 8px;
   padding: 15px;
   margin: 10px;
-  flex: 1 1 calc(33.333% - 20px); /* 3 cards per row with spacing */
+  flex: 0 1 calc(33.333% - 20px); /* 3 cards per row with spacing */
   box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
   transition: transform 0.2s;
 }
